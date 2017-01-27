@@ -12,16 +12,16 @@ _example:_ `! This rule applies for this thing which deserves notation`
 ## Site blocking rules: examples
 ### Blocking rule that makes an _exception_ for a network request
 This would be used to make an exception in order to get a piece of content to work. 
-_Typically used a **last resort** option_ 
+Typically used a **last resort** option 
 _example:_ `@@||tags.difficultvendorexample.com/folderexample/*/difficultfileexample.js$domain=difficultpubdomainexample.com`
 
-### Blocking rule to block a network request
+### Blocking rule to _block_ a network request
 This would be used to block a network request in order to get a piece of content to work. 
-_Typically used for sites that use an anti-ad blocker that would obstruct content when ad blocking is detected. _
-_Example:_ 
+Typically used for sites that use an anti-ad blocker that would obstruct content when ad blocking is detected.
+_example:_ 
 `||antiadblockingresourcehostexample.com/antiadblockingfileexample.js$domain=publisherdomainexample.com`
 
-### Blocking rule to globally block a third party
+### Blocking rule to _globally block a third party_
 This would be used to block a third network request for an ad server, vendor, etc. 
 _Example:_ 
 `||thirdpartydomain.com^$third-party`
