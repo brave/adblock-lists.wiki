@@ -1,4 +1,7 @@
 # References
+
+Below is a summary of the most important rules. See https://adblockplus.org/filters for more information on this ruleset syntax.
+
 ## Writing blocking rules: syntax reference
 * _**Prefix**_ with `@@` for _**exceptions**_ 
 * Use `||` for _**host anchored filters**_
