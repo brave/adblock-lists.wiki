@@ -1,8 +1,8 @@
 Brave ships a large number of filter rules to protect user privacy.  These come from many projects, including EasyList, EasyPrivacy and uBlock Origin, among others.
 
-Sometimes these rules not only blocking tracking related resources, but also resources related to desirable / benign website functionality, causing websites to "break".  In those cases, Brave *may* add exception rules to allow some limited advertising and tracking resources, to "unbreak" a site.
+Sometimes these rules not only block tracking related resources, but also resources related to desirable / benign website functionality, causing websites to "break".  In those cases, Brave *may* add exception rules to allow some limited advertising and tracking resources, to "unbreak" a site.
 
-This document outlines the Brave's general policy on when to create such how to tailor them, and for how long.
+This document outlines Brave's general policy on when to create such how to tailor them, and for how long.
 
 Resource Exception Policy
 ---
