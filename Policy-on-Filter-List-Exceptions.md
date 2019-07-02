@@ -7,3 +7,5 @@ This document outlines the Brave's general policy on when to create such how to 
 - If a tracking or advertising resource is only needed to "unbreak" a small number of sites, Brave will preference improving webcompat over both some risk of privacy loss on that site, and dedicating significant developer time to custom-build a narrower solution.
 - If a tracking or advertising resource is needed to "unbreak" a large number sites (web-scale), Brave will preference dedicating developer or research resources to develop a narrow, privacy preserving solution.
 - All privacy-risking resources excepted / allowed by Brave for web compatibility reasons will be tagged in Github so future solutions can improve the situation.
+
+Ping pes@brave.com / @pes10k with questions.
