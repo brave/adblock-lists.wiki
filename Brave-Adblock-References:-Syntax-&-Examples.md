@@ -6,6 +6,8 @@ Below is a summary of the most important rules. See https://adblockplus.org/filt
 * _**Prefix**_ with `@@` for _**exceptions**_ 
 * Use `||` for _**host anchored filters**_
 * Use `@@||` to _**allow a list**_ with _**a host anchored filter**_
+* Add `$important` to overrule any exception
+* Add `$badfilter` to except a specific rule
 * _**Append**_ `$domain=domainname.com` to the end of a rule to apply that rule to a specific domain.
 * Append `^$third-party` to rules that apply to third parties.
 _example:_ `||thirdpartydomainexample.com^$third-party`
@@ -28,3 +30,11 @@ _example:_
 This would be used to block a third network request for an ad server, vendor, etc. 
 _Example:_ 
 `||thirdpartydomain.com^$third-party`
+
+### Wanting to avoid a block. Which overrules a specific block on the url. Removes the rule from being applied.
+_Example:_ 
+`||thirdpartydomain.com^$third-party,badfilter`
+
+### To force a block no matter the exceptions (may cause breakages on those sites needing the exceptions)
+_Example:_ 
+`||thirdpartydomain.com^$third-party,important`
