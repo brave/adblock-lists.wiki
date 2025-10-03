@@ -1,6 +1,6 @@
 # References
 
-Below is a summary of the most important rules. See the [uBlock Origin static filter syntax page](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax) for more information on this syntax and [this support page](https://support.brave.app/hc/en-us/articles/6449369961741-How-do-I-manage-adblock-filters-in-Brave) for what is supported in Brave.
+Below is a summary of the most important rules. See [uBlock Origin's wiki](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax) for more information on this ruleset syntax and [this support page](https://support.brave.app/hc/en-us/articles/6449369961741-How-do-I-manage-adblock-filters-in-Brave) for what is supported in Brave.
 
 ## Writing blocking rules: syntax reference
 * _**Prefix**_ with `@@` for _**exceptions**_ 
