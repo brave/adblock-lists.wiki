@@ -1,6 +1,6 @@
 # References
 
-Below is a summary of the most important rules. See https://adblockplus.org/filters for more information on this ruleset syntax and [this wiki page](https://github.com/brave/ad-block/wiki/Filter-List-Format-Compatibility) for what is supported in Brave.
+Below is a summary of the most important rules. See https://adblockplus.org/filters for more information on this ruleset syntax and [this support page](https://support.brave.app/hc/en-us/articles/6449369961741-How-do-I-manage-adblock-filters-in-Brave) for what is supported in Brave.
 
 ## Writing blocking rules: syntax reference
 * _**Prefix**_ with `@@` for _**exceptions**_ 
